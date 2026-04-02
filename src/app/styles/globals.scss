@@ -1,0 +1,38 @@
+*,
+html,
+body {
+  box-sizing: border-box;
+}
+
+* {
+  box-sizing: inherit;
+}
+
+li {
+  list-style: none;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+input {
+  border: none;
+  outline: none;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  max-width: 1900px;
+  height: 900px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin: 0 auto;
+  padding: 20px;
+  overflow: hidden;
+}

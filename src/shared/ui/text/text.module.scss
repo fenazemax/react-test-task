@@ -1,0 +1,25 @@
+@use "../../../app/styles/colors.scss" as colors;
+
+.Text {
+  font-weight: 500;
+
+  &__color-base {
+    color: colors.$black;
+  }
+
+  &__color-error {
+    color: colors.$red;
+  }
+
+  &__size-S {
+    font-size: 16px;
+  }
+
+  &__size-M {
+    font-size: 20px;
+  }
+
+  &__size-L {
+    font-size: 32px;
+  }
+}

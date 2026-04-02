@@ -1,0 +1,14 @@
+.ProductDetails {
+  &__container {
+    position: relative;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 20px 0;
+  }
+
+  &__button-back {
+    position: absolute;
+    top: 0;
+    left: -85px;
+  }
+}

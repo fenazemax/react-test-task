@@ -1,0 +1,21 @@
+@use "../../../app/styles/mixin.scss" as mixin;
+
+.ProductData {
+  &__container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 50%;
+  }
+
+  &__content {
+    display: flex;
+    gap: 15px;
+  }
+
+  &__description {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+}

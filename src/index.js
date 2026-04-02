@@ -1,17 +1,31 @@
-import React from 'react'
-import ReactDOM from 'react-dom'
+import React from "react";
+import App from "./app/App";
+import { createBrowserRouter } from "react-router";
+import { RouterProvider } from "react-router/dom";
+import { ROUTES } from "./app/constants";
+import { createRoot } from "react-dom/client";
+import { Provider } from "react-redux";
+import { store } from "./app/providers/store";
 
-import App from './App'
+import "./app/styles/globals.scss";
 
-import './styles/index.css'
+const root = createRoot(document.getElementById("root"));
 
-const rootView = document.getElementById('root')
+const router = createBrowserRouter([
+  {
+    path: "/",
+    element: <App />,
+    children: ROUTES.map((route) => ({
+      path: route.path,
+      element: <route.element />,
+    })),
+  },
+]);
 
-if (rootView) {
-  ReactDOM.render(
-    <React.StrictMode>
-      <App />
-    </React.StrictMode>,
-    rootView
-  )
-}
+root.render(
+  <React.StrictMode>
+    <Provider store={store}>
+      <RouterProvider router={router} />
+    </Provider>
+  </React.StrictMode>,
+);

@@ -1,0 +1,7 @@
+@use "../../../app/styles/mixin.scss" as mixin;
+
+.ProductItem {
+  &__container {
+    @include mixin.centerItems;
+  }
+}

@@ -1,0 +1,13 @@
+@use "../../../app/styles/colors.scss" as colors;
+
+.SearchOptions {
+  &__container {
+    display: flex;
+    gap: 15px;
+  }
+
+  &__input-search {
+    font-size: 18px;
+    border-bottom: 2px solid colors.$light-gray;
+  }
+}

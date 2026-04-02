@@ -1,0 +1,12 @@
+@use "../../../app/styles/mixin.scss" as mixin;
+
+.ProductSlider {
+  &__container {
+    @include mixin.centerItems;
+  }
+
+  &__img {
+    width: 150px;
+    height: 150px;
+  }
+}

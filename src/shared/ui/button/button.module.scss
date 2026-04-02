@@ -1,0 +1,43 @@
+@use "../../../app/styles/colors.scss" as colors;
+
+.Button {
+  max-width: 150px;
+  font-size: 22px;
+  background-color: transparent;
+  border: none;
+  border-radius: 10px;
+  color: colors.$black;
+  cursor: pointer;
+  transition:
+    color,
+    0.3s ease-in-out;
+
+  &::hover {
+    color: colors.$light-gray;
+  }
+
+  &:disabled {
+    background-color: colors.$light-gray;
+    cursor: not-allowed;
+  }
+
+  &__delete {
+    color: colors.$red;
+  }
+
+  &__base {
+    background-color: colors.$blue;
+    color: colors.$white;
+    border: 1px solid colors.$light-gray;
+    font-size: 18px;
+  }
+
+  &__active {
+    border: 1px solid colors.$black;
+    background-color: colors.$darkBlue;
+  }
+
+  &__error {
+    color: colors.$red;
+  }
+}
